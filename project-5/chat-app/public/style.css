@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f9;
+}
+
+#container {
+  display: flex;
+  width: 80%;
+  height: 80%;
+}
+
+#leftSide {
+  width: 25%;
+  padding: 20px;
+  background-color: #fff;
+  border-right: 2px solid #ddd;
+}
+
+#rightSide {
+  width: 75%;
+  padding: 20px;
+  background-color: #fff;
+}
+
+h2 {
+  color: #333;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#connectionIdDisplay {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+#recipientIdInput {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+#messagesContainer {
+  height: 400px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+#chatInputContainer {
+  display: flex;
+  width: 100%;
+}
+
+#chatMessageInput {
+  width: 85%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  resize: none;
+}
+
+#chatSendButton {
+  width: 15%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+#chatSendButton:hover {
+  background-color: #218838;
+}
+
+.sent {
+  text-align: right;
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.received {
+  text-align: left;
+  background-color: #f1f1f1;
+  color: #333;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}

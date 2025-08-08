@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Enhanced Chat Application</title>
+    <link
+      rel="stylesheet"
+      href="public/style.css"
+    />
+    <link
+      rel="icon"
+      href="data:,"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <!-- Left Side: Connect and Input Recipient ID -->
+      <div id="leftSide">
+        <h2>Connect</h2>
+        <button id="connectButton">Connect</button>
+        <div id="connectionIdDisplay">Connection ID: Not connected</div>
+        <hr />
+        <h2>Recipient ID</h2>
+        <input
+          type="text"
+          id="recipientIdInput"
+          placeholder="Enter Recipient ID"
+        />
+      </div>
+
+      <!-- Right Side: Room Chat -->
+      <div id="rightSide">
+        <h2>Room Chat</h2>
+        <div id="messagesContainer"></div>
+        <textarea
+          id="chatMessageInput"
+          placeholder="Type a message..."
+          rows="3"
+        ></textarea>
+        <button id="chatSendButton">Send</button>
+      </div>
+    </div>
+
+    <script src="public/script.js"></script>
+  </body>
+</html>
